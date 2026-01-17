@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#FFFFFF" rx="60"/>
+  
+  <!-- Teal triangle (left) -->
+  <polygon points="256,256 150,180 150,332" fill="#1abc9c"/>
+  
+  <!-- Red triangle (top) -->
+  <polygon points="256,256 320,140 410,200" fill="#ff6b6b"/>
+  
+  <!-- Yellow triangle (right) -->
+  <polygon points="256,256 380,200 420,320" fill="#ffd93d"/>
+  
+  <!-- Blue triangle (bottom-left) -->
+  <polygon points="256,256 180,350 280,400" fill="#0066a1"/>
+  
+  <!-- Center white circle -->
+  <circle cx="256" cy="256" r="35" fill="#FFFFFF"/>
+</svg>
